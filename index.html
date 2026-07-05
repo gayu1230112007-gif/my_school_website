@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Kids Academy</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #4b0082, #6a0dad);
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* NAVBAR */
+nav {
+    background: #ffd700;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+nav a {
+    margin: 0 25px;
+    text-decoration: none;
+    color: #1e3c72;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #6a0dad;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+    background: url("https://images.unsplash.com/photo-1588072432836-e10032774350") no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-box {
+    background: rgba(255,255,255,0.9);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 60%;
+}
+
+.hero-box h1 {
+    color: #4b0082;
+    font-size: 40px;
+}
+
+.hero-box p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.hero-box button {
+    background: #4b0082;
+    color: gold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 20px;
+    background: white;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    background: #f0f0f0;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #6a0dad;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin-top: 40px;
+    color: #4b0082;
+}
+
+/* FOOTER */
+footer {
+    background: #4b0082;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Royal Kids Academy
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="admission.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-box">
+    <h1>Welcome to Royal Learning</h1>
+    <p>Where little stars shine bright </p>
+    <button onclick="showMessage()">Explore</button>
+    <p id="msg"></p>
+</div>
+</section>
+
+<!-- FEATURES -->
+<h2 class="section-title">Our Highlights</h2>
+
+<section class="features">
+
+<div class="card">
+<h3>🎨 Creative Learning</h3>
+<p>Fun activities for kids</p>
+</div>
+
+<div class="card">
+<h3> Smart Classes</h3>
+<p>Modern teaching methods</p>
+</div>
+
+<div class="card">
+<h3> Safe Campus</h3>
+<p>Secure & friendly environment</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Royal Kids Academy
+</footer>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").innerHTML =
+    " Welcome to the best kids academy!";
+}
+</script>
+
+</body>
+</html>

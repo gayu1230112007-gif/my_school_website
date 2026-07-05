@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admission - Royal Kids Academy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #4b0082, #6a0dad);
+    color: gold;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+nav {
+    text-align: center;
+    background: gold;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #1e3c72;
+}
+
+/* FORM BOX */
+.container {
+    width: 40%;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #4b0082;
+    color: gold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+}
+
+#msg {
+    margin-top: 15px;
+    color: green;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>👑 Royal Kids Academy</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="admission.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Admission Form</h1>
+
+<form onsubmit="submitForm(); return false;">
+<input type="text" placeholder="Child Name" required>
+<input type="number" placeholder="Age" required>
+<input type="text" placeholder="Parent Name" required>
+<button type="submit">Apply Now</button>
+</form>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+function submitForm(){
+    document.getElementById("msg").innerHTML="✅ Application Submitted!";
+}
+</script>
+
+</body>
+</html>
